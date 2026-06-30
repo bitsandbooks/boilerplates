@@ -32,3 +32,6 @@ dist/
 
 # Test outputs
 config.yaml
+
+# UV
+uv.lock
